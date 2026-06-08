@@ -1,0 +1,16 @@
+[project]
+name = "steam-genres"
+version = "0.1.0"
+description = "Analyze popularity and profitability of Steam games by tag"
+requires-python = ">=3.11"
+dependencies = [
+    "requests>=2.32",
+    "beautifulsoup4>=4.12",
+    "lxml>=5.0",
+    "pandas>=2.2",
+    "numpy>=2.0",
+    "scipy>=1.14",
+    "matplotlib>=3.9",
+    "tqdm>=4.66",
+    "jupyter>=1.0",
+]
